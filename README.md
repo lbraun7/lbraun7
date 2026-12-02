@@ -61,6 +61,3 @@ I enjoy solving complex engineering problems, designing reliable architectures, 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-braun-20235395/)
 
----
-
-*Building reliable software, solving complex problems, and continuously improving as an engineer.*
