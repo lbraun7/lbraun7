@@ -57,7 +57,7 @@ I enjoy solving complex engineering problems, designing reliable architectures, 
 - **Elint Tech** — Backend Developer
 - **Contus** — Python Developer
 
-## 📫 Connect with me
+## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-braun-20235395/)
 
